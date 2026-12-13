@@ -1,0 +1,11 @@
+impl,max_drift,runs,failures,rate
+lease-no-drift,0,10000,0,0
+lease-no-drift,0.1,10000,0,0
+lease-no-drift,0.2,10000,4,0.0004
+lease-no-drift,0.3,10000,16,0.0016
+lease-no-drift,0.4,10000,31,0.0031
+none (correct),0,10000,0,0
+none (correct),0.1,10000,0,0
+none (correct),0.2,10000,0,0
+none (correct),0.3,10000,0,0
+none (correct),0.4,10000,0,0

@@ -1,0 +1,12 @@
+bug,seed,kind,min_duration_s,events,nodes,clients,detail
+vote-not-persisted,1203,election-safety,7.3897,5240,3,6,n2 and n1 are both leader in term 31
+figure8-commit,43509,state-machine-safety,9.91785,17949,5,5,"n4 applied entry 461 from term 35, but n3 applied a different entry (term 33) at that index"
+unconditional-truncate,2,state-machine-safety,3.58601,2970,5,2,"n3 applied entry 12 from term 12, but n2 applied a different entry (term 1) at that index"
+commit-past-new,50,state-machine-safety,3.56406,2617,3,5,"n2 applied entry 22 from term 1, but n1 applied a different entry (term 6) at that index"
+relative-next,2,state-machine-safety,6.29402,5532,5,2,"n4 applied entry 8 from term 18, but n3 applied a different entry (term 3) at that index"
+ack-before-fsync,50,state-machine-safety,1.50023,919,3,5,"n0 applied entry 21 from term 5, but n2 applied a different entry (term 1) at that index"
+stale-read,39,linearizability,7.07031,2171,3,1,"history of key ""k4"" (14 ops) is not linearizable"
+lease-from-ack,7714,lease-safety,1.88818,1349,3,3,n0 (term 4) holds a read lease although a leader for term 5 exists
+lease-no-drift,5928,lease-safety,6.40488,3393,3,1,n0 (term 6) holds a read lease although a leader for term 7 exists
+no-dedup,1,linearizability,0.664062,1559,5,4,"history of key ""k0"" (29 ops) is not linearizable"
+snapshot-drops-sessions,44,linearizability,3.33984,4921,7,2,"history of key ""k4"" (13 ops) is not linearizable"

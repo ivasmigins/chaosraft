@@ -1,0 +1,25 @@
+bug,mode,runs,failures,rate,first_seed,virtual_s_to_first,median_detect_s,detected_by,lin_inconclusive,aborted,wall_s
+none (correct),swarm,100000,0,0,,,,,160,0,64.0906
+none (correct),fixed,5000,0,0,,,,,0,0,3.81818
+vote-not-persisted,swarm,100000,22,0.00022,1203,12027.390,5.231,election-safety:22,159,0,58.199
+vote-not-persisted,fixed,5000,1,0.0002,4300,42990.962,0.962,election-safety:1,0,0,3.87013
+figure8-commit,swarm,100000,4,4e-05,43509,435089.918,5.925,state-machine-safety:4,160,0,57.5188
+figure8-commit,fixed,5000,0,0,,,,,0,0,4.02728
+unconditional-truncate,swarm,100000,43535,0.43535,2,13.586,4.198,linearizability:3 state-machine-safety:43532,7,0,20.9088
+unconditional-truncate,fixed,5000,3185,0.637,1,9.788,4.098,state-machine-safety:3185,0,0,0.665811
+commit-past-new,swarm,100000,2502,0.02502,50,493.564,5.691,state-machine-safety:2502,156,0,64.4885
+commit-past-new,fixed,5000,10,0.002,216,2158.275,6.479,state-machine-safety:10,0,0,4.19511
+relative-next,swarm,100000,45338,0.45338,2,16.294,4.013,state-machine-safety:45338,4,0,12.3624
+relative-next,fixed,5000,2918,0.5836,5,42.200,3.790,state-machine-safety:2918,0,0,0.445115
+ack-before-fsync,swarm,100000,2701,0.02701,50,491.500,5.977,state-machine-safety:2701,148,0,61.5847
+ack-before-fsync,fixed,5000,12,0.0024,647,6464.416,4.327,state-machine-safety:12,0,0,3.84358
+stale-read,swarm,100000,10825,0.10825,39,390.000,10.000,linearizability:10825,463,0,103.898
+stale-read,fixed,5000,91,0.0182,16,160.000,10.000,linearizability:91,0,0,5.26177
+lease-from-ack,swarm,100000,14,0.00014,7714,77131.888,3.684,lease-safety:14,247,0,75.9427
+lease-from-ack,fixed,5000,0,0,,,,,0,0,4.4876
+lease-no-drift,swarm,100000,5,5e-05,5928,59276.405,5.009,lease-safety:5,254,0,80.9038
+lease-no-drift,fixed,5000,0,0,,,,,0,0,5.58701
+no-dedup,swarm,100000,98534,0.98534,1,10.000,10.000,linearizability:98534,151,0,84.5526
+no-dedup,fixed,5000,5000,1,1,10.000,10.000,linearizability:5000,0,0,5.08027
+snapshot-drops-sessions,swarm,100000,6120,0.0612,44,440.000,10.000,linearizability:6120,192,0,87.0019
+snapshot-drops-sessions,fixed,5000,29,0.0058,192,1920.000,10.000,linearizability:29,0,0,6.51067

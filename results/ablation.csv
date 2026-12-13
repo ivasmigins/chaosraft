@@ -1,0 +1,78 @@
+bug,ablation,runs,failures,rate
+vote-not-persisted,all faults,5000,2,0.0004
+vote-not-persisted,no drops,5000,2,0.0004
+vote-not-persisted,no duplication,5000,1,0.0002
+vote-not-persisted,no delay spikes,5000,0,0
+vote-not-persisted,no partitions,5000,1,0.0002
+vote-not-persisted,no crashes,5000,0,0
+vote-not-persisted,no clock drift,5000,0,0
+figure8-commit,all faults,5000,0,0
+figure8-commit,no drops,5000,1,0.0002
+figure8-commit,no duplication,5000,0,0
+figure8-commit,no delay spikes,5000,0,0
+figure8-commit,no partitions,5000,0,0
+figure8-commit,no crashes,5000,0,0
+figure8-commit,no clock drift,5000,0,0
+unconditional-truncate,all faults,5000,2108,0.4216
+unconditional-truncate,no drops,5000,2345,0.469
+unconditional-truncate,no duplication,5000,2056,0.4112
+unconditional-truncate,no delay spikes,5000,1794,0.3588
+unconditional-truncate,no partitions,5000,1711,0.3422
+unconditional-truncate,no crashes,5000,1278,0.2556
+unconditional-truncate,no clock drift,5000,2176,0.4352
+commit-past-new,all faults,5000,124,0.0248
+commit-past-new,no drops,5000,138,0.0276
+commit-past-new,no duplication,5000,124,0.0248
+commit-past-new,no delay spikes,5000,144,0.0288
+commit-past-new,no partitions,5000,67,0.0134
+commit-past-new,no crashes,5000,44,0.0088
+commit-past-new,no clock drift,5000,117,0.0234
+relative-next,all faults,5000,2286,0.4572
+relative-next,no drops,5000,2399,0.4798
+relative-next,no duplication,5000,2186,0.4372
+relative-next,no delay spikes,5000,1943,0.3886
+relative-next,no partitions,5000,1726,0.3452
+relative-next,no crashes,5000,1340,0.268
+relative-next,no clock drift,5000,2307,0.4614
+ack-before-fsync,all faults,5000,140,0.028
+ack-before-fsync,no drops,5000,202,0.0404
+ack-before-fsync,no duplication,5000,120,0.024
+ack-before-fsync,no delay spikes,5000,201,0.0402
+ack-before-fsync,no partitions,5000,137,0.0274
+ack-before-fsync,no crashes,5000,0,0
+ack-before-fsync,no clock drift,5000,151,0.0302
+stale-read,all faults,5000,541,0.1082
+stale-read,no drops,5000,582,0.1164
+stale-read,no duplication,5000,493,0.0986
+stale-read,no delay spikes,5000,518,0.1036
+stale-read,no partitions,5000,442,0.0884
+stale-read,no crashes,5000,116,0.0232
+stale-read,no clock drift,5000,516,0.1032
+lease-from-ack,all faults,5000,0,0
+lease-from-ack,no drops,5000,0,0
+lease-from-ack,no duplication,5000,3,0.0006
+lease-from-ack,no delay spikes,5000,1,0.0002
+lease-from-ack,no partitions,5000,0,0
+lease-from-ack,no crashes,5000,1,0.0002
+lease-from-ack,no clock drift,5000,2,0.0004
+lease-no-drift,all faults,5000,0,0
+lease-no-drift,no drops,5000,0,0
+lease-no-drift,no duplication,5000,0,0
+lease-no-drift,no delay spikes,5000,0,0
+lease-no-drift,no partitions,5000,0,0
+lease-no-drift,no crashes,5000,0,0
+lease-no-drift,no clock drift,5000,0,0
+no-dedup,all faults,5000,4941,0.9882
+no-dedup,no drops,5000,4823,0.9646
+no-dedup,no duplication,5000,4812,0.9624
+no-dedup,no delay spikes,5000,4903,0.9806
+no-dedup,no partitions,5000,4907,0.9814
+no-dedup,no crashes,5000,4908,0.9816
+no-dedup,no clock drift,5000,4933,0.9866
+snapshot-drops-sessions,all faults,5000,309,0.0618
+snapshot-drops-sessions,no drops,5000,188,0.0376
+snapshot-drops-sessions,no duplication,5000,298,0.0596
+snapshot-drops-sessions,no delay spikes,5000,276,0.0552
+snapshot-drops-sessions,no partitions,5000,286,0.0572
+snapshot-drops-sessions,no crashes,5000,45,0.009
+snapshot-drops-sessions,no clock drift,5000,305,0.061

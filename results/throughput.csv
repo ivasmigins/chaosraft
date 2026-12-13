@@ -1,0 +1,5 @@
+workers,lin_check,runs,wall_s,runs_per_s,events_per_s,virtual_s_per_wall_s,cluster_hours_per_wall_min,trace_mismatches
+1,true,2000,7.54275,265.155,7.03438e+06,2651.55,44.1926,0
+1,false,2000,6.77629,295.147,7.83003e+06,2951.47,49.1911,0
+18,true,2000,1.8313,1092.12,2.89731e+07,10921.2,182.02,0
+18,false,2000,1.74801,1144.16,3.03537e+07,11441.6,190.693,0
