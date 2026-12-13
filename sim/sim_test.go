@@ -98,6 +98,9 @@ var regressionSeeds = map[Bug]struct {
 	kind string
 }{
 	BugVoteNotPersisted:      {1203, "election-safety"},
+	BugFigure8Commit:         {43509, "state-machine-safety"},
+	BugLeaseFromAck:          {7714, "lease-safety"},
+	BugLeaseIgnoresDrift:     {5928, "lease-safety"},
 	BugUnconditionalTruncate: {2, "state-machine-safety"},
 	BugCommitPastNew:         {50, "state-machine-safety"},
 	BugRelativeNext:          {2, "state-machine-safety"},

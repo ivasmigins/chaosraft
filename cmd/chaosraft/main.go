@@ -63,9 +63,13 @@ func main() {
 		r := sim.Run(c)
 		fmt.Printf("seed=%d bug=%q virtual=%.3fs wall=%v events=%d trace=%016x\n",
 			r.Seed, r.Bug, float64(r.EndTime)/1e6, time.Since(start).Round(time.Microsecond), r.Stats.Events, r.TraceHash)
-		fmt.Printf("ops=%d pending=%d elections=%d maxterm=%d crashes=%d partitions=%d snapshots=%d msgs=%d dropped=%d lin=%v (%d steps)\n",
+		lin := fmt.Sprintf("%v (%d steps)", r.Lin, r.LinSteps)
+		if r.Violation != nil && r.Violation.Kind != "linearizability" {
+			lin = "not checked (run stopped at invariant violation)"
+		}
+		fmt.Printf("ops=%d pending=%d elections=%d maxterm=%d crashes=%d partitions=%d snapshots=%d msgs=%d dropped=%d lin=%s\n",
 			r.Stats.OpsCompleted, r.Stats.OpsPending, r.Stats.Elections, r.Stats.MaxTerm, r.Stats.Crashes,
-			r.Stats.Partitions, r.Stats.Snapshots, r.Stats.MsgsSent, r.Stats.MsgsDropped, r.Lin, r.LinSteps)
+			r.Stats.Partitions, r.Stats.Snapshots, r.Stats.MsgsSent, r.Stats.MsgsDropped, lin)
 		if r.Violation != nil {
 			fmt.Println("VIOLATION:", r.Violation)
 			os.Exit(1)
