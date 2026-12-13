@@ -1,0 +1,16 @@
+# Go
+/chaosraft
+/experiments
+*.test
+*.prof
+*.out
+
+# Python
+.venv/
+__pycache__/
+*.pyc
+
+# OS / editors
+.DS_Store
+.idea/
+.vscode/
